@@ -1,0 +1,52 @@
+import turtle as tt
+t = tt.Turtle()
+
+tt.bgcolor("black")
+t.pencolor("gold")
+t.pensize(3)
+t.speed(0)
+
+def draw_flower(x, y, color):
+        t.penup()
+        t.setpos(x, y)
+        t.pendown()
+        t.fillcolor(color)
+        t.begin_fill()
+        for i in range(4):
+                t.circle(90, 90)
+                t.left(120)
+                t.circle(90, 90)
+                t.left(120)
+                t.left(360/12)
+        t.end_fill()
+
+draw_flower(380, -800, "purple")
+draw_flower(380, -600, "violet")
+draw_flower(380, -400, "purple")
+draw_flower(380, -200, "violet")
+draw_flower(380, 0, "red")
+draw_flower(380, 200, "violet")
+draw_flower(380, 400, "purple")
+draw_flower(380, 600, "violet")
+draw_flower(380, 800, "purple")
+
+draw_flower(180, 800, "violet")
+draw_flower(-43, 800, "red")
+draw_flower(-250, 800, "violet")
+
+draw_flower(-460, 800, "purple")
+draw_flower(-460, 600, "violet")
+draw_flower(-460, 400, "purple")
+draw_flower(-460, 200, "violet")
+draw_flower(-460, 0, "red")
+draw_flower(-460, -200, "violet")
+draw_flower(-460, -400, "purple")
+draw_flower(-460, -600, "violet")
+draw_flower(-460, -800, "purple")
+
+draw_flower(-250, -800, "violet")
+draw_flower(-43, -800, "red")
+draw_flower(180, -800, "violet")
+
+t.hideturtle()
+tt.done()
